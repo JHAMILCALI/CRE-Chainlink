@@ -1,0 +1,11 @@
+{
+  "name": "optimus-cre-demo",
+  "private": true,
+  "workspaces": ["apps/*","packages/*"],
+  "scripts": {
+    "dev:api": "npm -w apps/api run dev",
+    "dev:web": "npm -w apps/web run dev",
+    "dev": "npm run dev:api & npm run dev:web",
+    "build": "npm -w apps/api run build && npm -w apps/web run build"
+  }
+}
